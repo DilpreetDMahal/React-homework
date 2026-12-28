@@ -3,12 +3,31 @@
 
 import { ProductGrid } from "./components/ProductGrid";
 import { products } from "./data/products";
+import { Navbar } from "./components/Navbar";
+import { Footer } from "./components/Footer";
+
+const nav = [
+  {
+    label: "Shop",
+    href: "#",
+  },
+  {
+    label: "Favourites",
+    href: "#",
+  },
+  {
+    label: "Cart",
+    href: "#",
+  },
+];
 
 function App() {
   return (
-    <main className="min-h-screen bg-gray-50 p-8">
+    <>
+      <Navbar title="SummitGear Market" nav={nav} />
       <ProductGrid products={products} />
-    </main>
+      <Footer companyName="SummitGear Market" />
+    </>
   );
 }
 

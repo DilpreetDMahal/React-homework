@@ -2,7 +2,7 @@ import type { Product } from "../types/product";
 
 export const ProductCard = ({ product }: { product: Product }) => {
   return (
-    <div className="m-2 bg-white border border-gray-200 rounded-lg overflow-hidden">
+    <div className="m-2 bg-white border border-white rounded-lg overflow-hidden">
       <div className="bg-gray-200 p-4">
         <img
           className="w-full h-52 object-contain"
