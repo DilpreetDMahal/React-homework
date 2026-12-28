@@ -4,6 +4,7 @@ import { Footer } from "./components/Footer";
 import { products } from "./data/products";
 import { ProductSection } from "./components/ProductSection";
 import { EmptyState } from "./components/EmptyState";
+import { StatsBar } from "./components/StatsBar";
 
 const nav = [
   {
@@ -25,6 +26,7 @@ function App() {
     <>
       <Navbar title="SummitGear Market" nav={nav} />
       <main className="p-10 bg-gray-100">
+        <StatsBar products={products} />
         {/* <ProductGrid products={products} /> */}
         <ProductSection products={products} />
         <EmptyState products={products} />
